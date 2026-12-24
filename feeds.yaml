@@ -1,0 +1,9 @@
+# Kaynak eklemek/çıkarmak için bu dosyayı düzenleyin.
+# tur: rss | sayfa     dil: en | es | fr | de | tr
+kaynaklar:
+  - {ad: BBC World, tur: rss, dil: en, url: "https://feeds.bbci.co.uk/news/world/rss.xml", en_fazla: 8}
+  - {ad: El País, tur: rss, dil: es, url: "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada", en_fazla: 8}
+  - {ad: France 24, tur: rss, dil: fr, url: "https://www.france24.com/fr/rss", en_fazla: 8}
+  - {ad: Tagesschau, tur: rss, dil: de, url: "https://www.tagesschau.de/index~rss2.xml", en_fazla: 8}
+  # Normal web sayfası örneği (baştaki # işaretlerini kaldırın):
+  # - {ad: Site Adı, tur: sayfa, dil: en, url: "https://ornek.com/haberler", en_fazla: 8, secici: "article h2 a"}

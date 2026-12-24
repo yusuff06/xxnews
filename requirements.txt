@@ -1,0 +1,10 @@
+feedparser
+requests
+pyyaml
+beautifulsoup4
+trafilatura
+sentence-transformers
+transformers
+sentencepiece
+edge-tts
+piper-tts
