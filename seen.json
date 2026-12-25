@@ -1,5 +1,5 @@
 {
- "son_calisma": "2026-12-25T12:04:52.847391+03:00",
+ "son_calisma": "2026-12-25T23:34:31.691738+03:00",
  "linkler": {
   "https://www.bbc.co.uk/news/articles/cmvggevxrdzno": "2026-12-24",
   "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo": "2026-12-24",
@@ -70,7 +70,31 @@
   "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko": "2026-12-25",
   "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html": "2026-12-25",
   "https://www.tagesschau.de/tagesschau_20_uhr/video-1706642.html": "2026-12-25",
-  "https://www.tagesschau.de/tagesschau_20_uhr/video-1706646.html": "2026-12-25"
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1706646.html": "2026-12-25",
+  "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno": "2026-12-25",
+  "https://www.bbc.co.uk/news/articles/ck055pjm7gyno": "2026-12-25",
+  "https://www.bbc.co.uk/news/articles/crp331wp7gnlo": "2026-12-25",
+  "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko": "2026-12-25",
+  "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html": "2026-12-25",
+  "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html": "2026-12-25",
+  "https://elpais.com/espana/madrid/2026-12-25/nuevo-jarro-de-agua-fria-para-los-profesores-en-huelga-de-madrid-ayuso-les-obliga-a-poner-las-notas-antes-del-12-de-enero.html": "2026-12-25",
+  "https://elpais.com/television/series/2026-12-25/las-plataformas-confirman-16-series-canceladas-en-una-sola-noche.html": "2026-12-25",
+  "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts": "2026-12-25",
+  "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9": "2026-12-25",
+  "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games": "2026-12-25",
+  "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba": "2026-12-25",
+  "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie": "2026-12-25",
+  "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre": "2026-12-25",
+  "https://www.france24.com/fr/vid%C3%A9o/20261225-no%C3%ABl-au-c%C5%93ur-de-la-junte-birmane-une-tr%C3%AAve-de-36-heures-pour-les-chr%C3%A9tiens": "2026-12-25",
+  "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs": "2026-12-25",
+  "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html": "2026-12-25",
+  "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html": "2026-12-25",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1706884.html": "2026-12-25",
+  "https://www.tagesschau.de/video/video-1706892.html": "2026-12-25",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1706876.html": "2026-12-25",
+  "https://www.tagesschau.de/video/video-1706792.html": "2026-12-25",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1706878.html": "2026-12-25",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1706880.html": "2026-12-25"
  },
  "haberler": [
   {
@@ -319,6 +343,90 @@
   },
   {
    "metin": "Weihnachtspost über den Ozean: NDR sendet „Gruß an Bord“ an Seeleute weltweit. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "China warns of global economic chaos over US chip law. China warns of global economic chaos over US chip law\n- Published\nChina has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if th",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "US storms leave over 200,000 without power and travel disrupted on Christmas Day. US storms leave over 200,000 without power and travel disrupted on Christmas Day\n- Published\nWinter storms are threatening Christmas celebrations across the US as gusty winds, snow and rain leave hund",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing. Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing\n- Published\nPope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day b",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg. South African influencer Sbahle Mpisane, 33, found dead in Johannesburg\n- Published\nA South African fitness influencer and reality TV star, Sbahle Mpisane, has been found dead in Johannesburg, local m",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "El PP y el PSOE cierran filas con el discurso del Rey. Los socialistas se adhieren a las “reflexiones bienintencionadas” de Felipe VI, pero recuerdan también a los migrantes fallecidos “intentando llegar a nuestras costas” y a las víctimas de la violencia",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán. El Papa llama a “despertar” de las conciencias en su mensaje de Navidad y reivindica “el poder del derecho y no el derecho de la fuerza”",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Nuevo jarro de agua fría para los profesores en huelga de Madrid: Ayuso les obliga a poner las notas antes del 12 de enero. Un nuevo requerimiento, al que ha tenido acceso EL PAÍS, llegó a los centros educativos el martes para que sus profesores, sobre todo de Segundo de Bachillerato, evalúen a sus alumnos: “Es obligarme a",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Sangría en Nochebuena: Las plataformas confirman 16 series canceladas en una sola noche. Apple TV, Netflix o Amazon Prime Video resuelven el futuro de varias producciones cuyo destino no era muy halagüeño y que ahora quedarán a medias",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Madagascar : une task force mise en place pour fêter Noël en sécurité. 🇲🇬 À Madagascar, attaques et vols à main armée se multiplient pendant les fêtes de fin d'année. Les malfaiteurs cherchent à réunir de l’argent pour les célébrer. Face à ce banditisme saisonnier, la po",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Victor Wembanyama de retour à New York pour les Christmas Games. C’est le retour des traditionnels Christmas Games du basketball aux États-Unis et, par la même occasion, les retrouvailles de Victor Wembanyama avec New York. Au Madison Square Garden, les Spurs affro",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba. L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, troi",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie. En Savoie, deux frères de 17 et 21 ans ont sauvé la vie de deux skieurs ensevelis par une avalanche hier. Retour sur les images impressionnantes de ce sauvetage en temps réel.",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre. 🇨🇩 À Goma, dans l’Est de la RDC, les habitants célèbrent Noël malgré la guerre. Le Père Noël redonne le sourire aux enfants dans cette ville contrôlée par les rebelles du M23 depuis janvier 2025.",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Noël au cœur de la junte birmane : une trêve de 36 heures pour les chrétiens. Depuis le coup d’État militaire de 2021, la Birmanie est plongée dans une profonde guerre civile. Les combats se poursuivent et les populations civiles en paient le prix. Dans ce pays majoritairement ",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Finlande : l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs. L'engin volant abattu mercredi dans le centre de la Finlande était \"probablement\" un missile de croisière russe transportant des explosifs, a déclaré vendredi le président finlandais, ajoutant que rie",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\". Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber ",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "tagesschau 20:00 Uhr. Waffenruhe zwischen Ukraine und Russland weitgehend eingehalten, Finnland wirft Russland Luftraumverletzung vor, Papst Leo XIV. ruft in seiner Weihnachtsbotschaft zu mehr Menschlichkeit auf, Mindesten",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Russland und die Ukraine werfen sich gegenseitig Verstöße gegen vereinbarte Waffenruhe vor. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Mariia Fedorova, ARD Kiew, zu den Verstößen gegen die vereinbarte Waffenruhe. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Finnland wirft Russland Luftraumverletzung vor. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-25"
+  },
+  {
+   "metin": "Papst Leo XIV. hält seine Weihnachtsbotschaft und spendet den Segen \"Urbi et Orbi\". Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
    "tarih": "2026-12-25"
   }
  ]
