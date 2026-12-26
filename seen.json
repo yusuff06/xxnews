@@ -1,5 +1,5 @@
 {
- "son_calisma": "2026-12-26T11:44:07.648186+03:00",
+ "son_calisma": "2026-12-26T22:26:18.497191+03:00",
  "linkler": {
   "https://www.bbc.co.uk/news/articles/cmvggevxrdzno": "2026-12-24",
   "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo": "2026-12-24",
@@ -114,7 +114,33 @@
   "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks": "2026-12-26",
   "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html": "2026-12-26",
   "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html": "2026-12-26",
-  "https://www.tagesschau.de/video/video-1706906.html": "2026-12-26"
+  "https://www.tagesschau.de/video/video-1706906.html": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/c6y44ped40gzo": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cqrkk011ggjno": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cmy5530nvexxo": "2026-12-26",
+  "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html": "2026-12-26",
+  "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html": "2026-12-26",
+  "https://elpais.com/internacional/2026-12-26/de-la-a-de-abascal-a-la-z-de-zuckerberg-diccionario-de-la-ola-populista-que-recorre-el-mundo.html": "2026-12-26",
+  "https://elpais.com/deportes/2026-12-26/adam-ondra-y-un-soplador-electrico-de-hojas-para-secar-una-via-esta-el-mundo-de-la-escalada-en-roca-perdiendo-el-norte.html": "2026-12-26",
+  "https://www.france24.com/fr/vid%C3%A9o/20261226-chanson-de-no%C3%ABl-la-plus-vendue-au-monde-white-christmas-bing-crosby-irving-berlin-white-christmas-musique-culture-prime": "2026-12-26",
+  "https://www.france24.com/fr/vid%C3%A9o/20261226-danemark-le-hygge-un-art-de-vivre-et-un-sentiment-de-confort": "2026-12-26",
+  "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram": "2026-12-26",
+  "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram": "2026-12-26",
+  "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res": "2026-12-26",
+  "https://www.france24.com/fr/vid%C3%A9o/20261226-%C3%A9quateur-au-moins-17-morts-dans-des-glissements-de-terrain": "2026-12-26",
+  "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine": "2026-12-26",
+  "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl": "2026-12-26",
+  "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html": "2026-12-26",
+  "https://www.tagesschau.de/video/video-1707060.html": "2026-12-26",
+  "https://www.tagesschau.de/video/video-1707066.html": "2026-12-26",
+  "https://www.tagesschau.de/video/video-1707068.html": "2026-12-26",
+  "https://www.tagesschau.de/video/video-1706998.html": "2026-12-26",
+  "https://www.tagesschau.de/video/video-1707016.html": "2026-12-26",
+  "https://www.tagesschau.de/video/video-1707012.html": "2026-12-26",
+  "https://www.tagesschau.de/video/video-1706962.html": "2026-12-26"
  },
  "haberler": [
   {
@@ -515,6 +541,90 @@
   },
   {
    "metin": "Chile schließt Kupfermine wegen Umweltzerstörung. Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaf",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile. Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC. The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Hezbollah protests hit airport again after Christmas pause in Beirut. Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria. Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria\n- Published\nAt least 21 people have been killed and several injured in a crowd crush at the state government house in Nigeri",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return. Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return\n- Published\nThousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, a",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "At least 14 elderly people killed in retirement home fire in Brazil. At least 14 elderly people killed in retirement home fire in Brazil\n- Published\nAt least 14 people have been killed and eight others injured in a fire at a retirement home in southern Brazil, local of",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose. El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "De la A de Abascal a la Z de Zuckerberg, diccionario de la ola populista que recorre el mundo. El lenguaje muta y la propaganda gana terreno en un momento en el que los cordones sanitarios contra la ultraderecha han saltado por los aires",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Adam Ondra y un soplador eléctrico de hojas para secar una vía: ¿está el mundo de la escalada en roca perdiendo el norte?. El mejor escalador del siglo XXI solivianta a la comunidad con un ejercicio absurdo de polución sonora irrespetuosa con el medio ambiente",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "La chanson de Noël la plus vendue au monde est... \"White Christmas\" !. Quelle est la chanson de Noël la plus vendue au monde ? Si vous pensez que la réponse à cette question est évidente, et qu'il s'agit bien sûr de Mariah Carey et de son \"All I Want For Christmas Is You",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Danemark : le hygge, l'art de vivre au cœur du bonheur scandinave. Découvrez le hygge, ou l'art de vivre fondé sur le bien‑être des danois.",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Tchad : Déby promet de poursuivre les opérations contre Boko Haram. Cinquante-six militaires tchadiens ont été tués et 145 blessés lors d'une attaque jeudi du groupe jihadiste Boko Haram contre une patrouille, dans la région du lac Tchad, et des combats qui ont suivi,",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Serbie : une présidentielle sous le choc des explosions meurtrières. Les Serbes élisent dimanche leur président lors d'un scrutin qui doit confirmer la Liste étudiante, majoritaire au Parlement depuis octobre, malgré les explosions encore inexpliquées du 12 décembre da",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Équateur : au moins 17 morts dans des glissements de terrain. Au moins huit personnes sont mortes en Équateur, dont un mineur, dans des glissements de terrain et des inondations provoqués par de fortes pluies que les autorités attribuent au phénomène météorologi",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine. Claude Blanchemaison, ancien ambassadeur de France en Russie, est notre invité.",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Diese Änderungen kommen 2027 auf Versicherte zu. Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Wetterbilanz: Hitzesommer 2026 und die Folgen. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Syrerin mit Kind nach längerem Transit in München zurückgeführt. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Mehr als 7.000 Ebola-Tote in der DR Kongo. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Digitalminister Wildberger warnt vor Abhängigkeiten im Bereich KI. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-26"
+  },
+  {
+   "metin": "Starke Schneefälle in den Alpen: Straßensperrungen und Lawinengefahr. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
    "tarih": "2026-12-26"
   }
  ]
