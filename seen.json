@@ -1,5 +1,5 @@
 {
- "son_calisma": "2026-12-29T03:14:05.029752+03:00",
+ "son_calisma": "2026-12-29T12:41:20.421703+03:00",
  "linkler": {
   "https://www.bbc.co.uk/news/articles/cmvggevxrdzno": "2026-12-24",
   "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo": "2026-12-24",
@@ -229,7 +229,36 @@
   "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html": "2026-12-29",
   "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html": "2026-12-29",
   "https://www.tagesschau.de/tagesschau_20_uhr/video-1707942.html": "2026-12-29",
-  "https://www.tagesschau.de/tagesthemen/video-1707976.html": "2026-12-29"
+  "https://www.tagesschau.de/tagesthemen/video-1707976.html": "2026-12-29",
+  "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo": "2026-12-29",
+  "https://www.bbc.co.uk/news/articles/c9m223jg817po": "2026-12-29",
+  "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo": "2026-12-29",
+  "https://www.bbc.co.uk/news/articles/cqkggny12j9ro": "2026-12-29",
+  "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo": "2026-12-29",
+  "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html": "2026-12-29",
+  "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html": "2026-12-29",
+  "https://elpais.com/america/2026-12-29/el-laberinto-del-poder-en-cuba-quienes-mandan-en-la-isla.html": "2026-12-29",
+  "https://elpais.com/america/2026-12-29/miles-de-personas-en-la-habana-se-manifiestan-en-contra-del-ataque-de-ee-uu-este-suceso-confirma-que-no-desean-ningun-bien-a-la-nacion-cubana.html": "2026-12-29",
+  "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html": "2026-12-29",
+  "https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html": "2026-12-29",
+  "https://elpais.com/us/2026-12-29/marco-rubio-se-juega-su-futuro-politico-y-el-de-cuba-en-la-misma-partida.html": "2026-12-29",
+  "https://elpais.com/internacional/2026-12-29/un-bombardeo-no-tan-pequeno-bajo-la-doctrina-donroe-claves-del-ataque-de-ee-uu-a-cuba.html": "2026-12-29",
+  "https://www.france24.com/fr/sports/20261229-can-2027-motsepe-confiance-competition-ouganda-kenya-tanzanie": "2026-12-29",
+  "https://www.france24.com/fr/vid%C3%A9o/20261229-le-mexique-exige-le-respect-de-la-souverainet%C3%A9-de-cuba-apr%C3%A8s-l-attaque-am%C3%A9ricaine": "2026-12-29",
+  "https://www.france24.com/fr/%C3%A9missions/sports/20261229-kylian-mbapp%C3%A9-r%C3%A9compens%C3%A9-pour-sa-saison-aux-globe-soccer-awards-%C3%A0-duba%C3%AF": "2026-12-29",
+  "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re": "2026-12-29",
+  "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional": "2026-12-29",
+  "https://www.france24.com/fr/am%C3%A9riques/20261229-marco-rubio-figure-centrale-des-frappes-am%C3%A9ricaines-contre-cuba": "2026-12-29",
+  "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine": "2026-12-29",
+  "https://www.france24.com/fr/vid%C3%A9o/20261229-%C3%A0-miami-la-diaspora-cubaine-se-r%C3%A9jouit": "2026-12-29",
+  "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html": "2026-12-29",
+  "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html": "2026-12-29",
+  "https://www.tagesschau.de/video/video-1708024.html": "2026-12-29",
+  "https://www.tagesschau.de/video/video-1708076.html": "2026-12-29",
+  "https://www.tagesschau.de/video/video-1708048.html": "2026-12-29",
+  "https://www.tagesschau.de/video/video-1708042.html": "2026-12-29",
+  "https://www.tagesschau.de/video/video-1708110.html": "2026-12-29",
+  "https://www.tagesschau.de/video/video-1707720.html": "2026-12-29"
  },
  "haberler": [
   {
@@ -654,6 +683,86 @@
   },
   {
    "metin": "Fragen und Antworten zur Lage in Kuba. Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigst",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Democrats push war powers measure after Trump's strikes on Cuba. Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Putin admits Russian cruise missile entered Finnish airspace. The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Ukrainian pilot among four killed in plane crash near Nigerian airport. Ukrainian pilot among four killed in plane crash near Nigerian airport\n- Published\nFour people, including a Ukrainian pilot, have been killed after a plane crashed while approaching an airport in sout",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict. UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict\n- Published\nThe United Nations has expressed concern over an escalation in fighting in eastern Sudan near the border ",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly. How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly\n- Published\nWhen Sergeant David Worcester arrived at the scene of a fatal car accident in the Australian outback, he had ",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "El laberinto del poder en Cuba: ¿quiénes mandan en la isla?. La estructura vertical del país caribeño se sostiene en un equilibrio improbable entre el Gobierno, el Partido Comunista, las Fuerzas Armadas y la familia Castro",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Marco Rubio se juega su futuro político y el de Cuba en la misma partida. El secretario de Estado de Estados Unidos, hijo de inmigrantes cubanos, es partidario de una operación quirúrgica que no afecte a una posible candidatura presidencial",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Un bombardeo “no tan pequeño” bajo la ‘doctrina Donroe’: claves del ataque de EE UU a Cuba. Guillermo Pulido, experto en Defensa de la revista Ejércitos, analiza el bombardeo a la isla y las opciones del país cubano en este nuevo escenario",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "CAN 2027 : le patron de la CAF rassure sur la tenue de la compétition. Le président de la Confédération africaine de football (CAF), Patrice Motsepe, s'est à nouveau montré optimiste, lundi, quant à la tenue en 2027 de la Coupe d'Afrique des nations au Kenya, en Tanzanie",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Kylian Mbappé récompensé pour sa saison aux Globe Soccer Awards à Dubaï. L'attaquant du Real Madrid et capitaine de l'équipe de France Kylian Mbappé a remporté les titres de meilleur attaquant et meilleur joueur de la saison lors de la cérémonie des Globe Soccer Awards, qu",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Le Bangladesh accuse l'Inde d'avoir facilité l'apparition d'Hasina à la frontière. Le Bangladesh a exprimé, mardi, sa \"vive inquiétude\" concernant les circonstances de l'apparition de l'ex-Première ministre Sheikh Hasina, la veille, au poste-frontière de Petrapole, en Inde. Dacca ac",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional. Qualifiée d'\"État agresseur\" par Khartoum, l'Éthiopie est accusée de servir de base arrière aux paramilitaires des Forces de soutien rapide (FSR) pour frapper l'armée soudanaise. Le Conseil de sécurit",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers. Des responsables ukrainien et russe ont annoncé un accord sur les listes en vue d'un prochain échange de prisonniers de guerre, prévu mercredi selon la partie ukrainienne, et entre mercredi et jeudi s",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "À Miami, la diaspora cubaine se réjouit. Des milliers de Cubains ont célébré les frappes américaines à Miami, lundi, devant le restaurant cubain emblématique de la ville. Tous disent \"l'espoir\", et notamment celui d'une intervention américai",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es. Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianc",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest. \"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis ",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Jürgen Hardt, Außenpolitischer Sprecher d. Fraktion CDU/CSU, zur politischen Reaktion nach US-Angriff auf Kuba. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Alexander Schweitzer, Bundesarbeitsminister, über die Rentenpläne der Bundesregierung. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Nils Braunöhler, Radio Bremen, über den Feuerwerksverkauf in Bremerhaven. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-29"
+  },
+  {
+   "metin": "Bert Hoffmann, Politikwissenschaftler German Institute for Global and Area Studies, zur Lage Kubas. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
    "tarih": "2026-12-29"
   }
  ]
