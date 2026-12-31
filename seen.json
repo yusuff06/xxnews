@@ -1,5 +1,5 @@
 {
- "son_calisma": "2026-12-31T12:31:05.738915+03:00",
+ "son_calisma": "2027-01-01T00:24:57.071286+03:00",
  "linkler": {
   "https://www.bbc.co.uk/news/articles/cmvggevxrdzno": "2026-12-24",
   "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo": "2026-12-24",
@@ -367,65 +367,35 @@
   "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp": "2026-12-31",
   "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion": "2026-12-31",
   "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html": "2026-12-31",
-  "https://www.tagesschau.de/tagesschau_20_uhr/video-1708918.html": "2026-12-31"
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1708918.html": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko": "2027-01-01",
+  "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo": "2027-01-01",
+  "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go": "2027-01-01",
+  "https://www.bbc.co.uk/news/articles/cxg55q0zp831o": "2027-01-01",
+  "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html": "2027-01-01",
+  "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html": "2027-01-01",
+  "https://elpais.com/television/2026-12-31/que-ver-esta-nochevieja-guia-de-tv-hora-de-las-campanadas-y-quien-da-las-uvas-en-cada-cadena.html": "2027-01-01",
+  "https://elpais.com/cultura/2026-12-31/guia-para-seguir-por-television-el-concierto-de-ano-nuevo-2027-pregunta-a-pregunta.html": "2027-01-01",
+  "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html": "2027-01-01",
+  "https://elpais.com/smoda/2026-12-31/llamar-locos-a-sus-clientes-la-ultima-polemica-de-la-industria-del-lujo.html": "2027-01-01",
+  "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel": "2027-01-01",
+  "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir": "2027-01-01",
+  "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr": "2027-01-01",
+  "https://www.france24.com/fr/vid%C3%A9o/20261231-les-%C3%A9v%C3%A9nements-qui-ont-marqu%C3%A9-l-actualit%C3%A9-en-2026": "2027-01-01",
+  "https://www.france24.com/fr/vid%C3%A9o/20261231-2027-les-premi%C3%A8res-festivit%C3%A9s-en-australie-et-nouvelle-z%C3%A9lande": "2027-01-01",
+  "https://www.france24.com/fr/vid%C3%A9o/20261231-s%C3%A9n%C3%A9gal-une-jeune-p%C3%A2tissi%C3%A8re-met-en-valeur-les-produits-locaux": "2027-01-01",
+  "https://www.france24.com/fr/vid%C3%A9o/20261231-edwin-yansan%C3%A9-d%C3%A9voile-les-secrets-du-chocolat-chez-edwart": "2027-01-01",
+  "https://www.france24.com/fr/vid%C3%A9o/20261231-inde-au-moins-65-morts-dans-une-avalanche-dans-le-cachemire": "2027-01-01",
+  "https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html": "2027-01-01",
+  "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html": "2027-01-01",
+  "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html": "2027-01-01",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709154.html": "2027-01-01",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709144.html": "2027-01-01",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709148.html": "2027-01-01",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html": "2027-01-01",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709150.html": "2027-01-01"
  },
  "haberler": [
-  {
-   "metin": "Trump says he will not sign bill that puts tight limits on AI chip exports. Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal. Singapore becomes first country to charge Megaspeed in Nvidia chip scandal\n- Published\nSingapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles. Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Serbia's student-led movement declares victory in presidential election. Serbia's student-led movement declares victory in presidential election\n- Published\nSerbia's student led-movement declared victory in the country's presidential election on Sunday evening, with prelim",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Organisers detained after 21 die at Tiakola concert crush in Cameroon. Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Japan executes man who stabbed 19 people in a care home. Japan executes man who stabbed 19 people in a care home\n- Published\nJapan has executed two men on death row, one of whom was jailed for one of the country's deadliest mass killings.\nSatoshi Uematsu, 3",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Estados Unidos lanza un “ataque de precisión” contra Cuba. El presidente estadounidense califica la operación de “éxito absoluto” y dice que el objetivo era eliminar un “programa de drones”. El régimen cubano responde: “Patria o muerte, venceremos”",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Ataque de EE UU a Cuba, en vivo | Trump asegura que EE UU no tiene previstos más ataques contra la isla. EE UU ataca la isla para “eliminar su programa de drones y misiles” con 32 bombas de precisión | El Gobierno cubano condena el ataque y exige respeto a su soberanía",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Flightradar24 muestra varios aviones cisterna de EE UU volando cerca de Cuba durante los ataques. Flightradar24 muestra varios aviones cisterna de EE UU volando cerca de Cuba durante los ataques\nTrump ha anunciado este lunes que se ha llevado a cabo un bombardeo contra objetivos militares en La Ha",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "La izquierda alternativa busca rumbo en plena digestión del golpe electoral. Sacudidas por el 29-N, las fuerzas de Frente Amplio encaran debates cruciales para su futuro, entre ellos sobre el desafío nacionalista, el posible exceso de “moralismo” y el mensaje para llegar a los",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Rupert Wiederwald, WDR, zum Hauseinsturz in Leverkusen. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Deutsche Wirtschaftsverbände blicken gemischt auf 2027. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Krankenkassen warnen: Klinikreform droht an Ausnahmen der Länder zu scheitern. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
-   "tarih": "2026-12-28"
-  },
-  {
-   "metin": "Trump will Gesetz zur Kontrolle von KI-Chip-Exporten nicht unterzeichnen. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
-   "tarih": "2026-12-28"
-  },
   {
    "metin": "Hasina's foiled homecoming tests India's gamble on Bangladesh. Hasina's foiled homecoming tests India's gamble on Bangladesh\n- Published\nIndia has a Bangladesh problem again.\nJust when there were tentative signs of a reset with Dhaka, Sheikh Hasina's dramatic att",
    "tarih": "2026-12-29"
@@ -949,6 +919,98 @@
   {
    "metin": "tagesschau live löst tagesschau24 ab Januar 2027 ab. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
    "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes. Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "'The toughest year for Cubans' - BBC reports from Havana. 'The toughest year for Cubans' - BBC reports from Havana\nThe BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US launched strikes on a military facility and n",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Actor sues over Grand Theft Auto 6 character's resemblance to him. Actor sues over Grand Theft Auto 6 character's resemblance to him\n- Published\nAn actor has sued the makers of Grand Theft Auto 6, claiming images of one of the game's characters bear a substantial res",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Tour bus crashes in Turkey, killing 23 and injuring 25. Tour bus crashes in Turkey, killing 23 and injuring 25\n- Published\nAt least 23 people were killed and 25 others injured in eastern Turkey when a tour bus travelling to Georgia veered off an icy mounta",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país. El Gobierno cubano interrumpe la llegada de vuelos con sus ciudadanos expulsados en respuesta al ataque de Washington en La Habana",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes. El nuevo año ha comenzado en Oceanía y Asia entre fuegos artificiales, drones y abrazos.",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Qué ver esta Nochevieja en TV: las Campanadas y quién da las uvas en cada cadena. TVE apostará por la vuelta de ‘La casa de la música’ y un ecléctico grupo, mientras que Atresmedia mantiene sus clásicos. También vuelve José Mota o ‘Cachitos’...",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Guía para seguir por televisión el Concierto de Año Nuevo 2027, pregunta a pregunta. El bicentenario de Josef Strauss, el regreso de las Niñas Cantoras de Viena y un ballet con natación sincronizada marcan la 87ª edición de la popular cita musical de la Filarmónica de Viena, dirigida ",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una empresa multimillonaria”. Estas tribus han multiplicado el valor de las indemnizaciones concedidas por el Estado gracias a una estrategia de inversión basada en el largo plazo que ha batido con creces al mercado",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Llamar locos a sus clientes: la última polémica de la industria del lujo protagonizada por el jefe de Gucci. El conglomerado de empresas de alta gama Kering cae en bolsa tras las controvertidas declaraciones de su consejero delegado, Luca de Meo, que ahonda en el estigma de vanidad y la falta de juicio que m",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel. Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "🔴 En direct : Emmanuel Macron présente ses derniers vœux du Nouvel An avant la fin de son mandat. ",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Les événements qui ont marqué l’actualité en 2026. Alors que 2026 touche à sa fin, France 24 vous propose de revenir sur les événements qui ont marqué l’actualité cette année.",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "2027 ! Les premières festivités en Australie et Nouvelle-Zélande. Sydney, la ville portuaire du sud-est de l'Australie, autoproclamée \"capitale mondiale du Nouvel An\", sera parmi les premières à accueillir 2027.",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Sénégal : une jeune pâtissière met en valeur les produits locaux. 🇸🇳 Au Sénégal, une jeune pâtissière donne aux douceurs des fêtes un goût de terroir. Elle revisite chocolats et petits gâteaux avec du bouye, du bissap et du cajou. Une façon de mettre les produits lo",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Edwin Yansané dévoile les secrets du chocolat chez Edwart. À quelques heures du passage à la nouvelle année, les tables du réveillon se parent de leurs plus belles gourmandises. Parmi les incontournables des fêtes : le chocolat, qui se décline en une multitud",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Inde : au moins 65 morts dans une avalanche dans le Cachemire. Au moins ​65 personnes ont péri dans une avalanche dans la vallée de Gurez, dans la partie indienne du Cachemire, ​ont déclaré les autorités indiennes jeudi.",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr. Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit, wenig später folgten weitere Inseln. In Neuseeland, Australien und anderen Ländern wurde das neue Jahr mit gigantischen Feuerwerk-Show",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\". In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialref",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "tagesschau 20:00 Uhr. Tausende Menschen zur Silvesterfeier vor dem Brandenburger Tor erwartet, Gedenken an Opfer der Brandkatastrophe in Crans Montana vor einem Jahr, Gefangenenaustausch zwischen Russland und der Ukraine w",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Silvesterfeier in Berlin. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Menschen weltweit feiern den Jahreswechseln. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2027-01-01"
   }
  ]
 }
