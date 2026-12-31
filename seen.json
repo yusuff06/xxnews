@@ -1,5 +1,5 @@
 {
- "son_calisma": "2026-12-31T00:21:49.476345+03:00",
+ "son_calisma": "2026-12-31T12:31:05.738915+03:00",
  "linkler": {
   "https://www.bbc.co.uk/news/articles/cmvggevxrdzno": "2026-12-24",
   "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo": "2026-12-24",
@@ -342,7 +342,32 @@
   "https://www.tagesschau.de/tagesschau_20_uhr/video-1708910.html": "2026-12-31",
   "https://www.tagesschau.de/tagesschau_20_uhr/video-1708912.html": "2026-12-31",
   "https://www.tagesschau.de/tagesschau_20_uhr/video-1708914.html": "2026-12-31",
-  "https://www.tagesschau.de/tagesschau_20_uhr/video-1708916.html": "2026-12-31"
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1708916.html": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/crpddzjznj4yo": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko": "2026-12-31",
+  "https://elpais.com/clima-y-medio-ambiente/2026-12-31/2026-cierra-con-un-calentamiento-record-mientras-se-diluye-la-lucha-climatica-internacional.html": "2026-12-31",
+  "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html": "2026-12-31",
+  "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html": "2026-12-31",
+  "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html": "2026-12-31",
+  "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html": "2026-12-31",
+  "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html": "2026-12-31",
+  "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html": "2026-12-31",
+  "https://elpais.com/america/2026-12-31/cuba-un-ejercito-con-armas-sovieticas-y-envejecidas-frente-al-de-estados-unidos-el-gran-coloso-militar.html": "2026-12-31",
+  "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez": "2026-12-31",
+  "https://www.france24.com/fr/%C3%A9missions/focus/20261231-retrait-des-casques-bleus-du-sud-liban-quelle-solution-apr%C3%A8s-la-finul": "2026-12-31",
+  "https://www.france24.com/fr/vid%C3%A9o/20261231-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-l-ukraine-et-la-russie-apr%C3%A8s-des-frappes-meurtri%C3%A8res": "2026-12-31",
+  "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation": "2026-12-31",
+  "https://www.france24.com/fr/%C3%A9missions/sports/20261231-premier-league-arsenal-reprend-le-large-apr%C3%A8s-sa-victoire-%C3%A0-fulham": "2026-12-31",
+  "https://www.france24.com/fr/%C3%A9co-tech/20261231-cyberattaques-quelques-gestes-barri%C3%A8res-r%C3%A9duire-risques-intrusion": "2026-12-31",
+  "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp": "2026-12-31",
+  "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion": "2026-12-31",
+  "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html": "2026-12-31",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1708918.html": "2026-12-31"
  },
  "haberler": [
   {
@@ -831,6 +856,98 @@
   },
   {
    "metin": "Lange Schlangen an den Tankstellen vor Ende des Tankrabatts zum Jahreswechsel. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Dozens feared dead after avalanche buries Kashmir village. Dozens feared dead after avalanche buries Kashmir village\n- Published\nDozens of people are feared dead after a massive avalanche struck a remote village in Indian-administered Kashmir, the region's ch",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Trump signs legislation to ban Chinese cars from US market. The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Exhausted Cubans want lives to improve but question whether US strikes will help. Exhausted Cubans want lives to improve but question whether US strikes will help\n- Published\nSitting on the quayside in the Port of Havana, fishing with homemade rods and lines, Miguel RamÃrez and his",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Woolworths says cyber-attack cost the Australian supermarket giant $647m. Woolworths says cyber-attack cost the Australian supermarket giant $647m\n- Published\nAustralian retail giant Woolworths has revealed A$1bn ($647m, Â£509m) in losses this month after it suffered a cybe",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Al Jazeera cameraman killed in drone strike on hotel in Sudan. Al Jazeera cameraman killed in drone strike on hotel in Sudan\n- Published\nAn Al Jazeera cameraman has been killed in a drone strike in Sudan, near the border with Ethiopia, the news outlet says.\nAl-Ta",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Former Liberia vice-president ordered back to prison over drug charges. Former Liberia vice-president ordered back to prison over drug charges\n- Published\nA court in Liberia has ordered former Vice-President Jewel Howard-Taylor to return to prison after prosecutors said h",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage. Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage\n- Published\nNigerian singer Seyi Vibez has apologised to fans after he failed to show up at his concert in Lag",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "2026 cierra con un calentamiento récord mientras se diluye la lucha climática internacional. Este año se disputa con 2024 ser el más caluroso de los registrados hasta ahora. Las políticas verdes se debilitan pese al agravamiento de los eventos meteorológicos extremos",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno. Los obispos son defensores absolutos de la regularización y apelan a la dignidad de las personas frente a conceptos como “remigración” o “prioridad nacional”",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Ceuta: cronología del mayor colapso de la frontera. EL PAÍS reconstruye el episodio migratorio más grave de la historia de la ciudad autónoma a través del relato de migrantes, policías y guardias civiles, la Administración central, las autoridades ceut",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "2026: el año histórico para el cine español. Tres películas en el concurso de Cannes, el triunfo en la meca de la animación, ‘La bola negra’ como la segunda película española más taquillera de la historia, una reconexión con el público nacional ",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo. Amancio Ortega vuelve a superar a Bernard Arnault como primer patrimonio europeo mientras Elon Musk roza el billón de dólares",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin. ¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin\nLa edad legal de jubilación con más de 38 años y medio cotizados se mantiene en los 65 años\nLa edad legal de j",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Cuba, un ejército con armas soviéticas y envejecidas frente al de Estados Unidos, el gran coloso militar. El presupuesto militar de La Habana apenas daría para comprar un caza de última generación de EE UU frente a las centenares de miles de millones que dedica Washington a su Ejército",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez. Le site de traitement des demandes de permis de conduire a été suspendu mercredi soir préventivement à la suite d'une suspicion de cyberattaque, a annoncé jeudi Laurent Nuñez.",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?. La Finul, ce sont les yeux et les oreilles des Nations unies au sud du Liban. Mais les autorités libanaises redoutent le départ de cette mission de maintien de la paix de l’ONU après 48 ans de présenc",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes. Marquée par le souvenir du drame, la station suisse de Crans-Montana s'apprête à vivre une Saint-Sylvestre particulière. Un an après l'incendie du bar Le Constellation, qui a fait 41 morts et 115 bles",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Premier League : Arsenal reprend le large après sa victoire à Fulham. Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League. Menés, les Gunners ont renversé la rencontre en première période grâce à des buts d'Hincapié pui",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Cyberattaques : quelques \"gestes barrières\" pour réduire les risques d'intrusion. L'année 2026 a été ternie par une succession de cyberattaques, de la commission de la carte d'identité des journalistes professionnels au site de l'Assemblée nationale, en passant par la Direction des",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp. La Russie et l'Ukraine ont procédé à un échange de 350 prisonniers de guerre de chaque camp, dans le cadre d'un accord conclu sous médiation américaine en novembre, et impliquant au total 3 404 person",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Donald Trump envisage une nouvelle salve de frappes sur l'Iran, selon plusieurs médias. Le président américain n'exclut pas une nouvelle série de frappes contre l'Iran. Le sujet aurait été évoqué lors d'une réunion entre Donald Trump et ses plus proches conseillers, mercredi, dont le vic",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück. Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche. Die Aufarbeitung der Katastrophe ist ein Mammutverfahren, das Hinterbliebene und Überlebende ",
+   "tarih": "2026-12-31"
+  },
+  {
+   "metin": "tagesschau live löst tagesschau24 ab Januar 2027 ab. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
    "tarih": "2026-12-31"
   }
  ]
