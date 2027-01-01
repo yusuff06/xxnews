@@ -1,5 +1,5 @@
 {
- "son_calisma": "2027-01-01T12:51:13.915059+03:00",
+ "son_calisma": "2027-01-02T00:42:52.695920+03:00",
  "linkler": {
   "https://www.bbc.co.uk/news/articles/cmvggevxrdzno": "2026-12-24",
   "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo": "2026-12-24",
@@ -420,141 +420,37 @@
   "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html": "2027-01-01",
   "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html": "2027-01-01",
   "https://www.tagesschau.de/video/video-1709214.html": "2027-01-01",
-  "https://www.tagesschau.de/video/video-1709220.html": "2027-01-01"
+  "https://www.tagesschau.de/video/video-1709220.html": "2027-01-01",
+  "https://www.bbc.co.uk/news/articles/cmx22q790zl6o": "2027-01-02",
+  "https://www.bbc.co.uk/news/videos/c6pww7z5782ko": "2027-01-02",
+  "https://www.bbc.co.uk/news/articles/c94ggked2rzjo": "2027-01-02",
+  "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o": "2027-01-02",
+  "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o": "2027-01-02",
+  "https://www.bbc.co.uk/news/articles/cv4gg681zw37o": "2027-01-02",
+  "https://www.bbc.co.uk/news/articles/crgjj845g0ewo": "2027-01-02",
+  "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o": "2027-01-02",
+  "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html": "2027-01-02",
+  "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html": "2027-01-02",
+  "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html": "2027-01-02",
+  "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html": "2027-01-02",
+  "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html": "2027-01-02",
+  "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac": "2027-01-02",
+  "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation": "2027-01-02",
+  "https://www.france24.com/fr/vid%C3%A9o/20270101-retro-2026-nos-correspondants-racontent-leur-%C3%A9v%C3%A9nement-marquant-de-l-ann%C3%A9e": "2027-01-02",
+  "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus": "2027-01-02",
+  "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe": "2027-01-02",
+  "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile": "2027-01-02",
+  "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux": "2027-01-02",
+  "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac": "2027-01-02",
+  "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html": "2027-01-02",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709502.html": "2027-01-02",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709486.html": "2027-01-02",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709488.html": "2027-01-02",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709490.html": "2027-01-02",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709492.html": "2027-01-02",
+  "https://www.tagesschau.de/tagesschau_20_uhr/video-1709494.html": "2027-01-02"
  },
  "haberler": [
-  {
-   "metin": "Hasina's foiled homecoming tests India's gamble on Bangladesh. Hasina's foiled homecoming tests India's gamble on Bangladesh\n- Published\nIndia has a Bangladesh problem again.\nJust when there were tentative signs of a reset with Dhaka, Sheikh Hasina's dramatic att",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Falta la voz de los cubanos. Con el ataque a Cuba, Estados Unidos vuelve a arrogarse el derecho a intervenir en un país soberano al margen de la ley internacional",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”. Algunos cubanos confunden con truenos las explosiones en la zona de los astilleros de Casablanca",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Análisis del arsenal por el que Estados Unidos ha atacado a Cuba: un dron naval de gran eslora y un puñado de aparatos no tripulados de bajo coste. Las fotografías difundidas hasta el momento por la Administración estadounidense muestran vehículos aéreos fáciles de interceptar y una pequeña flota de embarcaciones de ataque en una fase inicial de ",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "USA / Cuba : le retour d'un bras de fer historique. 145 km, c’est la distance qui sépare Cuba des côtes de Floride. Et pourtant, ces deux pays s’opposent depuis près de 70 ans. Avec les frappes américaines de ce lundi et l’annonce par La Havane de la r",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "La présidente du Mexique sort de sa position de \"non ingérence\" et appelle au dialogue. La présidente mexicaine Claudia Sheinbaum a exigé lundi le respect \"sans condition\" de la souveraineté de Cuba et appelé au dialogue après les frappes américaines dans la nuit contre La Havane. \"La po",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Après les frappes états-uniennes à Cuba, la guerre des fausses images en ligne. Dans la foulée des frappes conduites par les États-Unis à La Havane, la capitale cubaine, dans la nuit du 27 au 28 décembre, de fausses images ont commencé à circuler sur les réseaux sociaux. Décrypta",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé. Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé lundi que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par l'at",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Plusieurs rassemblements en France pour dénoncer l'attaque américaine à Cuba. Des manifestants se sont rassemblés lundi soir dans plusieurs villes en France, à l'appel notamment du Parti communiste français et de La France insoumise, en soutien à la population cubaine et pour p",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Guinée : les familles réticentes à confier leurs manuscrits au musée. 🇬🇳 En Guinée, des manuscrits vieux de plusieurs siècles sont au cœur d’un bras de fer. L’État veut les réunir dans un nouveau musée national. Mais les familles qui les gardent depuis des générations c",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Frappes sur Cuba : Donald Trump se vante d'un succès total. Quelques heures après avoir fait bombarder une installation militaire de la Havane, Donald Trump a affirmé lundi que des discussions étaient ouvertes avec les dirigeants de Cuba, tout en menaçant d'al",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen. Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Fragen und Antworten zur Lage in Kuba. Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigst",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Democrats push war powers measure after Trump's strikes on Cuba. Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Putin admits Russian cruise missile entered Finnish airspace. The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Ukrainian pilot among four killed in plane crash near Nigerian airport. Ukrainian pilot among four killed in plane crash near Nigerian airport\n- Published\nFour people, including a Ukrainian pilot, have been killed after a plane crashed while approaching an airport in sout",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict. UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict\n- Published\nThe United Nations has expressed concern over an escalation in fighting in eastern Sudan near the border ",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly. How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly\n- Published\nWhen Sergeant David Worcester arrived at the scene of a fatal car accident in the Australian outback, he had ",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "El laberinto del poder en Cuba: ¿quiénes mandan en la isla?. La estructura vertical del país caribeño se sostiene en un equilibrio improbable entre el Gobierno, el Partido Comunista, las Fuerzas Armadas y la familia Castro",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Marco Rubio se juega su futuro político y el de Cuba en la misma partida. El secretario de Estado de Estados Unidos, hijo de inmigrantes cubanos, es partidario de una operación quirúrgica que no afecte a una posible candidatura presidencial",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Un bombardeo “no tan pequeño” bajo la ‘doctrina Donroe’: claves del ataque de EE UU a Cuba. Guillermo Pulido, experto en Defensa de la revista Ejércitos, analiza el bombardeo a la isla y las opciones del país cubano en este nuevo escenario",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "CAN 2027 : le patron de la CAF rassure sur la tenue de la compétition. Le président de la Confédération africaine de football (CAF), Patrice Motsepe, s'est à nouveau montré optimiste, lundi, quant à la tenue en 2027 de la Coupe d'Afrique des nations au Kenya, en Tanzanie",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Kylian Mbappé récompensé pour sa saison aux Globe Soccer Awards à Dubaï. L'attaquant du Real Madrid et capitaine de l'équipe de France Kylian Mbappé a remporté les titres de meilleur attaquant et meilleur joueur de la saison lors de la cérémonie des Globe Soccer Awards, qu",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Le Bangladesh accuse l'Inde d'avoir facilité l'apparition d'Hasina à la frontière. Le Bangladesh a exprimé, mardi, sa \"vive inquiétude\" concernant les circonstances de l'apparition de l'ex-Première ministre Sheikh Hasina, la veille, au poste-frontière de Petrapole, en Inde. Dacca ac",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional. Qualifiée d'\"État agresseur\" par Khartoum, l'Éthiopie est accusée de servir de base arrière aux paramilitaires des Forces de soutien rapide (FSR) pour frapper l'armée soudanaise. Le Conseil de sécurit",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers. Des responsables ukrainien et russe ont annoncé un accord sur les listes en vue d'un prochain échange de prisonniers de guerre, prévu mercredi selon la partie ukrainienne, et entre mercredi et jeudi s",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "À Miami, la diaspora cubaine se réjouit. Des milliers de Cubains ont célébré les frappes américaines à Miami, lundi, devant le restaurant cubain emblématique de la ville. Tous disent \"l'espoir\", et notamment celui d'une intervention américai",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es. Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianc",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest. \"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis ",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Jürgen Hardt, Außenpolitischer Sprecher d. Fraktion CDU/CSU, zur politischen Reaktion nach US-Angriff auf Kuba. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Alexander Schweitzer, Bundesarbeitsminister, über die Rentenpläne der Bundesregierung. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Nils Braunöhler, Radio Bremen, über den Feuerwerksverkauf in Bremerhaven. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
-   "tarih": "2026-12-29"
-  },
-  {
-   "metin": "Bert Hoffmann, Politikwissenschaftler German Institute for Global and Area Studies, zur Lage Kubas. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
-   "tarih": "2026-12-29"
-  },
   {
    "metin": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting. US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting\n- Published\nThe US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce",
    "tarih": "2026-12-30"
@@ -1134,6 +1030,98 @@
   {
    "metin": "Diese positiven Trends brachte 2026. Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive",
    "tarih": "2027-01-01"
+  },
+  {
+   "metin": "Kashmir villagers tell BBC they dug for avalanche survivors for days. Kashmir villagers tell BBC they dug for avalanche survivors for days\n- Published\nVillagers spent four days searching through the snow as news of the avalanche that killed dozens in Indian-administered",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Inside Havana shipyard targeted by US strikes. BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Cuba says drones targeted in US strikes were for 'defensive' use. The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say. Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say\n- Published\nEighteen Palestinians have been killed by Israeli air strikes and artillery attacks in Gaza as the new year began, ac",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire. As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office. US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "In pictures: World rings in new year with spectacular celebrations. In pictures: World rings in new year with spectacular celebrations\nImage source, Maja Smiejkowska/PA Media\nImage caption,\nLondon lit up the skies with Europe's largest annual fireworks display\nByDulci",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Truck explosion in New York City injures eight people. The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”. El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja “aproximadamente 29 bajas”. De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja “aproximadamente 29 bajas”\nEl presidente colombiano señala que el operativo se ejecutó a la 1.3",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso. El mandatario anuncia un alza a los aranceles de vehículos y componentes de Canadá. Esto tras firmar una ley para prohibir la importación de automóviles chinos durante 15 años",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches. El Ministerio de Comercio chino califica la ley que prohíbe coches chinos en EE UU hasta 2042 de “unilateral y proteccionista”",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac. À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation. 🇸🇳 Bassirou Diomaye Faye espère une année 2027 \"moins rude\" pour le Sénégal. Après une année de tensions autour de la dette, le président salue l’obtention d’un prêt du FMI. Selon lui, cet accord lève",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus. Les recherches continuent pour retrouver d'éventuels survivants dans le Cachemire indien, où des chutes de neige historiques ont provoqué des avalanches faisant au moins 72 morts, alors que dix person",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe. L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Guerre en Ukraine : une trêve de Nouvel an fragile. Emmanuelle Chaze est en direct de Kiev.",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux. 🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians e",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland. Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch ",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "tagesschau 20:00 Uhr. Mehr als 400 Festnahmen an Silvester in Berlin, Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana, Tote bei israelischen Angriffen im Gazastreifen, Papst Leo XIV. ruft zum n",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Papst Leo XIV. ruft bei Neujahrsansprache zu Frieden und Versöhnung auf. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Tote nach israelischen Angriffen im Gazastreifen. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2027-01-02"
+  },
+  {
+   "metin": "Start des staatlich geförderten Altersvorsorgedepots. Hauptnavigation\nNebennavigation\nInhalt\nFußzeile\nSuchbegriff\nInland\nUntermenü Inland einblenden\nAusland\nUntermenü Ausland einblenden\nWirtschaft\nUntermenü Wirtschaft einblenden\nWissen\nUntermenü Wissen e",
+   "tarih": "2027-01-02"
   }
  ]
 }
